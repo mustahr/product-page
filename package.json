@@ -12,7 +12,10 @@
     "start": "next start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
-    "vercel-build": "next build --webpack"
+    "vercel-build": "next build --webpack",
+    "predev": "node scripts/prepare-mykhmariya.mjs",
+    "prebuild": "node scripts/prepare-mykhmariya.mjs",
+    "prevercel-build": "node scripts/prepare-mykhmariya.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",

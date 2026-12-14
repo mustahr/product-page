@@ -44,3 +44,8 @@ next-env.d.ts
 /.codex/
 /outputs/
 /work/
+
+# generated from the versioned cinematic media archive
+/public/assets/mykhmariya/frames/
+/public/assets/mykhmariya/frames-hd/
+/public/assets/mykhmariya/trio-*.webp

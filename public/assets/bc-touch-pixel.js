@@ -11,7 +11,7 @@
   }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
   window.fbq('init', pixelId);
   window.fbq('trackSingle', pixelId, 'PageView');
-  if (['coffret', 'hammam'].includes(document.body.dataset.bcProduct)) window.fbq('trackSingle', pixelId, 'ViewContent', {
+  if (['coffret', 'hammam', 'mykhmariya'].includes(document.body.dataset.bcProduct)) window.fbq('trackSingle', pixelId, 'ViewContent', {
     content_ids: ['bc-touch-' + document.body.dataset.bcProduct], content_type: 'product',
     content_name: document.body.dataset.bcName || 'Coffret B&C Touch'
   });
